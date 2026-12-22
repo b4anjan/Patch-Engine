@@ -8,7 +8,7 @@ Patch Engine checks, patches and repairs Windows computers from one window. This
 
 This repository holds the website only. Computer names, times and results in the examples are made up.
 
-Fonts: Archivo, Public Sans and Cascadia Code, SIL Open Font License 1.1 (in `fonts`).
+Fonts: Space Grotesk, IBM Plex Sans, IBM Plex Mono and Barlow Semi Condensed, SIL Open Font License 1.1 (in `fonts`).
 
 ## License
 

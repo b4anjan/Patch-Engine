@@ -12,9 +12,10 @@ The website is provided "as is", without warranty of any kind.
 
 Third-party files keep their own licenses and are not covered by this notice:
 
-  fonts/archivo.woff2         Archivo         SIL Open Font License 1.1
-  fonts/public-sans.woff2     Public Sans     SIL Open Font License 1.1
-  fonts/cascadia-code.woff2   Cascadia Code   SIL Open Font License 1.1
+  fonts/space-grotesk.woff2             Space Grotesk           SIL Open Font License 1.1
+  fonts/ibm-plex-sans-*.woff2           IBM Plex Sans           SIL Open Font License 1.1
+  fonts/ibm-plex-mono-*.woff2           IBM Plex Mono           SIL Open Font License 1.1
+  fonts/barlow-semi-condensed-*.woff2   Barlow Semi Condensed   SIL Open Font License 1.1
 
 The full license text is beside each font. Product names on the website belong
 to their owners.
