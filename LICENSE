@@ -1,0 +1,20 @@
+Copyright (c) 2026 Mohan Karki. All rights reserved.
+
+This repository holds the Patch Engine website: its text, design, images and
+code. You may view it here and on its published website. No other permission is
+given. You may not copy, change, publish, distribute, sell or reuse any part of
+it without written permission from Mohan Karki.
+
+GitHub's Terms of Service let other GitHub users view and fork a public
+repository on GitHub. This notice does not limit those rights.
+
+The website is provided "as is", without warranty of any kind.
+
+Third-party files keep their own licenses and are not covered by this notice:
+
+  fonts/archivo.woff2         Archivo         SIL Open Font License 1.1
+  fonts/public-sans.woff2     Public Sans     SIL Open Font License 1.1
+  fonts/cascadia-code.woff2   Cascadia Code   SIL Open Font License 1.1
+
+The full license text is beside each font. Product names on the website belong
+to their owners.

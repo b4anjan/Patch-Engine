@@ -10,4 +10,6 @@ This repository holds the website only. Computer names, times and results in the
 
 Fonts: Archivo, Public Sans and Cascadia Code, SIL Open Font License 1.1 (in `fonts`).
 
-Developed by Mohan Karki.
+## License
+
+Copyright 2026 Mohan Karki. All rights reserved. See [LICENSE](LICENSE).
