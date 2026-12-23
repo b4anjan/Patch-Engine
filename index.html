@@ -106,7 +106,7 @@ dialog{border:0;border-radius:8px;padding:0;width:min(680px,calc(100vw - 32px));
 <div class="gap" id="ovplay"></div>
 </div></section>
 
-<section class="band soft"><div class="in"><h2>The modules</h2><ul class="mods" id="modlist"></ul></div></section>
+<section class="band soft"><div class="in"><h2>The modules</h2><ul class="mods" id="modlist"></ul><p style="margin-top:24px"><a class="b" href="demo.html">Try the demo window</a></p></div></section>
 
 <section class="band"><div class="in ways">
 <div><h3>See how a file gets refused</h3><p>A working lab: edit a Fix, watch its hash change, approve it again.</p><a href="#integrity">Open the integrity lab</a></div>
@@ -304,7 +304,7 @@ details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px 
 </div>
 <!-- ============ GET STARTED ============ -->
 <div data-page="get-started">
-<section class="band"><div class="in"><h1>From a zip file to your first report</h1><p class="lead">If you have been given a copy, you need nothing else but Windows and an administrator account. The first run below only reads, so it is safe on your own computer.</p><p style="margin-top:22px"><a class="b" href="guide.html">Open the User Guide</a></p>
+<section class="band"><div class="in"><h1>From a zip file to your first report</h1><p class="lead">If you have been given a copy, you need nothing else but Windows and an administrator account. The first run below only reads, so it is safe on your own computer.</p><p style="margin-top:22px"><a class="b" href="guide.html">Open the User Guide</a> <a class="b" href="demo.html">Try the demo window</a></p>
 <ol class="steps" id="gs"></ol></div></section>
 <section class="band soft"><div class="in two"><div><h2>What you need</h2><table class="gap stack"><tbody><tr><td>Windows PowerShell 5.1</td><td>Already part of Windows 10, 11 and Server</td></tr><tr><td>Administrator rights</td><td>On this computer, and on the ones you work on</td></tr><tr><td>WinRM on the targets</td><td>TCP port 5985 open. Not needed for Local Run</td></tr><tr><td>Computer names</td><td>Use names, not IP addresses. Names use Kerberos, so TrustedHosts is never touched</td></tr><tr><td>RSAT</td><td>Only for the Add from AD button</td></tr></tbody></table></div>
 <div class="stk"><h2>What it leaves behind</h2><p>On your computer: only its own folder. It installs no service, no scheduled task and no program.</p><p>On a target: each module writes in its own folder under <code>C:\ProgramData</code>, locked to administrators. Backups and install logs stay there until you delete them.</p><p>An install runs as SYSTEM from a one-time task that is removed when it ends.</p><p>It never restarts a computer by itself. It lists the ones that need it, and you choose when.</p></div></div></section>
@@ -331,7 +331,7 @@ details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px 
 --t:14px;--s:13.500px;--x:12.500px;--h1:clamp(20px,1.900vw,24px);--h2:clamp(17px,1.450vw,19px);--h3:15.500px;--ld:15px}
 body{font-size:var(--t);line-height:1.55}h1,h2,h3{font-stretch:normal;font-weight:700;letter-spacing:-.02em}h1{font-size:var(--h1);line-height:1.12}h2,.gd .stk>h2{font-size:var(--h2);line-height:1.18}h3{font-size:var(--h3);letter-spacing:-.005em}
 .lead,.two .lead{font-size:var(--ld);line-height:1.55;margin-top:10px}.band{padding-block:clamp(30px,4vw,56px)}.hero{padding-block:clamp(26px,3vw,40px) 22px}
-.logo{font-size:30px;letter-spacing:-.02em}.logo svg{width:38px;height:38px}.nav a,.b,.find{font-size:var(--s)}.b{min-height:40px;padding:7px 15px}.nav a{padding:9px}.cp{font-size:var(--x)}
+.logo{font-size:30px;letter-spacing:-.02em}.logo svg{width:38px;height:38px}.nav a,.b,.find{font-size:var(--s)}.b{min-height:40px;padding:7px 15px}.nav a{padding:9px 7px}.cp{font-size:var(--x)}
 .mods b,.rel b{font-size:16px}.mods a{padding-block:12px}.mods span,.beats p,.gates p,.res p,.pair b,.cmp b,.capt,.chat,.steps p,.g p,.gd p,.out p,.parts,.rules,details p,.do span,.lists li button,.ways p,.two p{font-size:var(--s)}
 th,.mods i,.note,.ctl label,.key,.cat span,.pair,.try label,.ed label,.sop .see b,#fr span,kbd,.fl code{font-size:var(--x)}td,.stack,.cat b,.rail a{font-size:var(--s)}td{padding-block:9px}.rail a{padding-block:9px;min-height:40px}.cat li{padding-block:7px}
 code,.m{font-size:.92em}.code,.ed textarea,.pl .t{font-size:var(--x)}.tag{font-size:12.500px}.steps li::before{font-size:17px;line-height:1.3}.steps{margin-top:18px}.steps li{padding-block:7px;gap:2px 16px;align-items:baseline;grid-template-columns:28px minmax(0,220px) minmax(0,1fr)}.steps p{max-width:none;margin:0;line-height:1.45}.steps h3{margin:0}.do label::before{font-size:16px;line-height:1.5}.do label{padding-block:11px}summary{padding-block:12px}
@@ -529,7 +529,7 @@ function hashScene(cv){const A=new Float32Array(64),B=new Float32Array(64);let t
 /* ---------- pages ---------- */
 const start={},done=new Set();
 let modSel=0,sopSel=0;
-$('.nav').innerHTML=PAGES.map(p=>`<a href="#${p[0]}">${p[1]}</a>`).join('');$('#fnav').innerHTML=PAGES.map(p=>`<a href="#${p[0]}">${p[1]}</a>`).join('');
+$('.nav').innerHTML=PAGES.map(p=>`<a href="#${p[0]}">${p[1]}</a>`).join('').replace('</a>','</a><a href="demo.html">Demo</a>');$('#fnav').innerHTML=PAGES.map(p=>`<a href="#${p[0]}">${p[1]}</a>`).join('').replace('</a>','</a><a href="demo.html">Demo</a>');
 function route(first){let h=location.hash.slice(1)||'overview',pg=h;const m=MODS.findIndex(x=>x.id===h),s=SOPS.findIndex(x=>'fix-'+x[0]===h);
  if(m>=0){pg='modules';modSel=m}else if(s>=0){pg='repair';sopSel=s}else if(!PAGES.some(p=>p[0]===h))pg='overview';
  for(const e of $$('[data-page]'))e.classList.toggle('on',e.dataset.page===pg);
